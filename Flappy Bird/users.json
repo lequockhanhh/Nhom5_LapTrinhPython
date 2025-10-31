@@ -1,0 +1,62 @@
+{
+  "bao": {
+    "password": "bao",
+    "highscore": 0
+  },
+  "hien": {
+    "password": "hien",
+    "highscore": 0
+  },
+  "users": {
+    "bao": {
+      "password": "2e95ac47e6fc00030224e20194ce3a9bfa03717c32b5fa2e95b111d7053916a6",
+      "high_score": 56,
+      "coins": 305,
+      "selected_skin": "king",
+      "owned_skins": [
+        "yellow",
+        "blue",
+        "red",
+        "king",
+        "dragron",
+        "demon"
+      ]
+    },
+    "hien": {
+      "password": "b8d159afb5cad34830a6c9e2d4ea27b22400641956634bd23f1602c0e7fe6450",
+      "high_score": 99999
+    },
+    "khanh": {
+      "password": "fb54fa4898d04c18809206a434ff02c14de1cf42ba0a9fed44c8805dcb2c78fd",
+      "high_score": 33
+    },
+    "sang": {
+      "password": "f28d18c311d2ddfec22673b086153fbdf91ea3b13175453076a143b494608d24",
+      "high_score": 20,
+      "coins": 4,
+      "owned_skins": [
+        "yellow",
+        "demon"
+      ],
+      "selected_skin": "demon"
+    },
+    "hoaiem": {
+      "password": "e851ae847667bf7a30a6e8c590502f01b42226f87f9f9b80291192fa7a9f6623",
+      "high_score": 13,
+      "coins": 4,
+      "selected_skin": "yellow",
+      "owned_skins": [
+        "yellow"
+      ]
+    },
+    "hi": {
+      "password": "8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4",
+      "high_score": 6,
+      "coins": 3,
+      "selected_skin": "yellow",
+      "owned_skins": [
+        "yellow"
+      ]
+    }
+  }
+}
